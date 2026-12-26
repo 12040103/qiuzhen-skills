@@ -1,44 +1,54 @@
-# qiuzhen-skills · 求真实用 AI 技能合集（开箱即用 · 100% 纯本地可验）
+<p align="center">
+  <img src="./assets/banner.svg" alt="Qiuzhen Skills" width="100%" />
+</p>
 
-一套面向**科研人、高校/中小学老师、效率工作者与一人公司**的标准化 `SKILL.md` 工具箱。每个 Skill 都自带清晰流程、硬性边界或可运行 Python 脚本，零玄学提示词。
+<p align="center">
+  <img src="https://img.shields.io/badge/License-MIT-047857?style=for-the-badge" alt="MIT">
+  <img src="https://img.shields.io/badge/Skills-6%20Production%20Kits-1d4ed8?style=for-the-badge" alt="Skills">
+  <img src="https://img.shields.io/badge/Python-Zero%20Dependency-b45309?style=for-the-badge" alt="Python">
+  <img src="https://img.shields.io/badge/Compatible-Claude%20Code%20%7C%20WorkBuddy%20%7C%20Cursor-6d28d9?style=for-the-badge" alt="Compat">
+</p>
 
-## 📦 已上架 6 个高频开源技能
+> **6 套经真实教学、科研与创业高频打磨的即插即用 Agent Skill（含 7 个零依赖可执行脚本 + 26 篇完整工程规范）。**  
+> 告别“每次重复敲 500 字背景提示词”，直接把标准工艺卡装进你的 AI 助手，3 分钟跑出可核验成品。
 
-| 技能名 | 解决什么痛点 | 适用人群 |
-|---|---|---|
-| `collect-to-asset` | 看完好文章就吃灰？自动提炼摘要/金句/待追问问题并关联入库 | 知识工作者 / 自媒体 |
-| `real-literature-search-openalex-free` | AI 写综述爱编假论文？免密钥免费跑 OpenAlex 真题录检索与 PRISMA 统计 | 硕博研究生 / 科研人员 |
-| `doe-designer` | 实验排表靠拍脑袋？一键生成 Box-Behnken / CCD / 全因子随机化 `runs.csv` | 实验科学 / 工程研发 |
-| `lesson-pack` | 备课耗时太长？输入学科/年级/课时长，严格按分钟生成教案+任务单+练习 | 中小学教师 |
-| `meeting-to-actions` | 开完会没人动？自动拆解责任人/截止日，并专门抓出「无人认领的悬空坑」 | 团队管理者 / 一人公司 |
-| `plain-talk` | 方案报告满篇黑话看不懂？强制先答三问并按行清除空话 | 产品 / 咨询 / 汇报 |
+<p align="center">
+  <img src="./assets/arch_skills.svg" alt="Qiuzhen Skills Architecture" width="96%" />
+</p>
 
 ---
 
-## ⚡ 方式一：给新手的「邪修一句话安装法」（不用背任何命令行）
+### 🧰 收录的 6 大镇店 Skill（全部 MIT 免费可商用）
 
-如果你用的是 **WorkBuddy / Antigravity / Claude Code / Codex / Cursor** 等 AI 助手，直接把下面整段话复制发给它：
+| Skill 技能名 | 专治什么痛点 | 输入 → 产出成品 | 适用人群 |
+|---|---|---|---|
+| **`doe-designer`** | 配方/工艺优化瞎试错、浪费原料 | 3 因素范围 → 随机化 Box-Behnken / CCD / 全因子 `runs.csv` | 化工/材料/生物/制造研发 |
+| **`real-literature-search-openalex-free`** | AI 写论文胡编假文献与假 DOI | 检索词 → 0 费用 OpenAlex 真题录 + PRISMA 计数 + RIS/BibTeX | 本硕博研究生 / 高校教师 |
+| **`lesson-pack`** | 备一节课要熬夜拼 5 份文档 | 学科/年级/课题/时长 → 教案 + 课件大纲 + 学案 + 分层练习 + 作业（时间严丝合缝） | 中小学与高校教师 |
+| **`meeting-to-actions`** | 开完会没人动、事情悬空扯皮 | 会议转写/聊天记录 → 「谁 + 做什么 + 截止日 + 无人认领悬空警告」 | 管理者 / 一人公司 / 团队 |
+| **`collect-to-asset`** | 收藏夹吃灰几百篇，用时全找不到 | 网页/文章 → 去噪结构化知识卡 + 可检索本地归档 | 终身学习者 / 知识工作者 |
+| **`plain-talk`** | AI 满嘴“赋能/闭环/抓手”看不懂 | 任意晦涩方案/报告 → 前 10 行答清「这是啥/能干啥/值多少」大白话版 | 所有需要对外沟通的人 |
 
+---
+
+### ⚡ 30 秒极速安装（两种方法任选）
+
+#### 方式 A：小白“一句话让 AI 自己装”（推荐 · 零命令行）
+直接把下面这句话发给你的 **WorkBuddy / Claude Code / Antigravity / Cursor**：
 ```text
-我拿到了一个开源技能仓库：<填入你的GitHub仓库网址，例如 https://github.com/12040103/qiuzhen-skills>
-请按顺序帮我装进本地：
-1. 先读取仓库里的 README.md 和我要的那个 SKILL.md，用 3 句人话告诉我它能干嘛、需要什么前提、会不会覆盖我原有文件。
-2. 确认没有冲突后，帮我下载并安装到我的本地技能目录（如 ~/.workbuddy/skills/ 或当前项目的 .agents/skills/）。
-3. 只用仓库自带的公开 demo_materials/ 演示文件试跑一次，把结果和生成的文件路径发给我看；如果报错，直接告诉我怎么一步修好。
-注意：我是新手，别让我背命令，不要乱删我电脑文件，不要上传我的私人资料。
+请读取 GitHub 仓库 https://github.com/12040103/qiuzhen-skills，把里面的 6 个 Skill 安装到我的本地 skills 目录，并用 doe-designer 帮我跑一个 3 因素 Box-Behnken 示例验证安装成功。
 ```
 
-## 🛠️ 方式二：开发者标准安装（兼容 `vercel-labs/skills` 规范）
-
+#### 方式 B：开发者标准 Git 安装
 ```bash
-# 克隆仓库并按需复制技能到当前项目的 .agents/skills/
 git clone https://github.com/12040103/qiuzhen-skills.git
-cp -r qiuzhen-skills/skills/* .agents/skills/
-
-# 或使用 skills CLI（上线 GitHub 后即可使用）
-npx skills add 12040103/qiuzhen-skills
+cp -r qiuzhen-skills/skills/* ~/.agents/skills/
 ```
 
-## 🔄 后续更新与交流
-- 更多实战拆解与视频演示：公众号「求真本分」
-- 本仓库仅包含通用工具与公开演示样例，严格遵循 MIT 协议开源。
+---
+
+### 📚 配套开源教材与项目
+- 📖 **24.5 万字配套大书试读**：[《Skill 搭建与多 Skill 协同》在线免费试读](https://12040103.github.io/qiuzhen-books-preview/)
+- 🔬 **科研文献零幻觉独立工具包**：[`literature-truth-kit`](https://github.com/12040103/literature-truth-kit)
+- 📱 **4 合 1 零后端小程序开源模板**：[`qiuzhen-ai-toolbox-lite`](https://github.com/12040103/qiuzhen-ai-toolbox-lite)
+- **维护署名**：周博士 / 求真开源（微信公众号：**【求真本分】**）

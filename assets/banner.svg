@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="55%" stop-color="#0f766e"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="20" fill="url(#grid)"/>
+  <circle cx="1060" cy="70" r="140" fill="rgba(255,255,255,0.05)"/>
+  <circle cx="1120" cy="240" r="90" fill="rgba(253,230,138,0.08)"/>
+  <rect x="64" y="48" width="260" height="32" rx="16" fill="rgba(255,255,255,0.14)"/>
+  <text x="82" y="69" fill="#fde68a" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="14" font-weight="700">AGENT SKILLS · MIT LICENSE</text>
+  <text x="64" y="152" fill="#ffffff" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="44" font-weight="800">Qiuzhen Skills · 生产级开源技能库</text>
+  <text x="64" y="206" fill="rgba(255,255,255,0.88)" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="20">Plug-and-Play Agent Skills for Claude Code / WorkBuddy / Antigravity — DOE, Lesson Pack, OpenAlex, Plain Talk</text>
+  <text x="64" y="258" fill="rgba(255,255,255,0.62)" font-family="ui-monospace,Menlo,monospace" font-size="14">QIUZHEN OPEN SOURCE  ·  github.com/12040103  ·  MIT / CC BY-NC-SA</text>
+</svg>

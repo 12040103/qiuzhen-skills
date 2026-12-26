@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 320" width="1100" height="320">
+  <rect width="1100" height="320" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="40" y="44" fill="#0f172a" font-family="-apple-system,PingFang SC,sans-serif" font-size="20" font-weight="800">Qiuzhen Skills 工作架构：一句话触发 → 标准工艺卡（SKILL.md）→ 本地确定性脚本 → 可核验成品</text>
+  <rect x="40" y="80" width="210" height="190" rx="12" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="62" y="114" fill="#1d4ed8" font-family="-apple-system,PingFang SC,sans-serif" font-size="16" font-weight="800">1. 用户自然语言</text>
+  <text x="62" y="146" fill="#334155" font-family="-apple-system,PingFang SC,sans-serif" font-size="13">• "帮我排 3 因素 BBD 实验"</text>
+  <text x="62" y="174" fill="#334155" font-family="-apple-system,PingFang SC,sans-serif" font-size="13">• "45 分钟中学化学备课"</text>
+  <text x="62" y="202" fill="#334155" font-family="-apple-system,PingFang SC,sans-serif" font-size="13">• "查 50 篇真 DOI 文献"</text>
+  <text x="62" y="230" fill="#334155" font-family="-apple-system,PingFang SC,sans-serif" font-size="13">• "把会议纪要拆成派活单"</text>
+
+  <path d="M 255 175 L 298 175" stroke="#64748b" stroke-width="3" marker-end="url(#arr)"/>
+  <defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#64748b"/></marker></defs>
+
+  <rect x="305" y="80" width="230" height="190" rx="12" fill="#ecfdf5" stroke="#047857" stroke-width="2"/>
+  <text x="325" y="114" fill="#047857" font-family="-apple-system,PingFang SC,sans-serif" font-size="16" font-weight="800">2. SKILL.md 工艺卡</text>
+  <text x="325" y="146" fill="#334155" font-family="-apple-system,PingFang SC,sans-serif" font-size="13">• 明确触发条件与边界</text>
+  <text x="325" y="174" fill="#334155" font-family="-apple-system,PingFang SC,sans-serif" font-size="13">• 强制反幻觉与禁用黑话</text>
+  <text x="325" y="202" fill="#334155" font-family="-apple-system,PingFang SC,sans-serif" font-size="13">• 结构化输出模板约束</text>
+  <text x="325" y="230" fill="#334155" font-family="-apple-system,PingFang SC,sans-serif" font-size="13">• 跨模型复用（零绑定）</text>
+
+  <path d="M 540 175 L 583 175" stroke="#64748b" stroke-width="3" marker-end="url(#arr)"/>
+
+  <rect x="590" y="80" width="215" height="190" rx="12" fill="#fffbeb" stroke="#b45309" stroke-width="2"/>
+  <text x="610" y="114" fill="#b45309" font-family="-apple-system,PingFang SC,sans-serif" font-size="16" font-weight="800">3. 本地 Python 脚本</text>
+  <text x="610" y="146" fill="#334155" font-family="-apple-system,PingFang SC,sans-serif" font-size="13">• 零第三方依赖 / 标准库</text>
+  <text x="610" y="174" fill="#334155" font-family="-apple-system,PingFang SC,sans-serif" font-size="13">• 确定性数学/API 计算</text>
+  <text x="610" y="202" fill="#334155" font-family="-apple-system,PingFang SC,sans-serif" font-size="13">• 杜绝大模型口算出错</text>
+  <text x="610" y="230" fill="#334155" font-family="-apple-system,PingFang SC,sans-serif" font-size="13">• 100% 本地运行保隐私</text>
+
+  <path d="M 810 175 L 853 175" stroke="#64748b" stroke-width="3" marker-end="url(#arr)"/>
+
+  <rect x="860" y="80" width="200" height="190" rx="12" fill="#f5f3ff" stroke="#6d28d9" stroke-width="2"/>
+  <text x="880" y="114" fill="#6d28d9" font-family="-apple-system,PingFang SC,sans-serif" font-size="16" font-weight="800">4. 直接交付成品</text>
+  <text x="880" y="146" fill="#334155" font-family="-apple-system,PingFang SC,sans-serif" font-size="13">• runs.csv 实验方案</text>
+  <text x="880" y="174" fill="#334155" font-family="-apple-system,PingFang SC,sans-serif" font-size="13">• 教案+PPT+学案五件套</text>
+  <text x="880" y="202" fill="#334155" font-family="-apple-system,PingFang SC,sans-serif" font-size="13">• 真 DOI 文献与 RIS 表</text>
+  <text x="880" y="230" fill="#334155" font-family="-apple-system,PingFang SC,sans-serif" font-size="13">• 行动派活单 + 悬空预警</text>
+</svg>
