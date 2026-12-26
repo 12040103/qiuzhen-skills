@@ -1,0 +1,11 @@
+# lesson-pack 运行依赖
+# 档A(lesson_pack_html.py) 仅用标准库；档B(lesson_pack_gen.py) 落地真实 Office 需要下面两个。
+# 安装（用 WorkBuddy managed python 的 venv，避免污染本机环境）：
+#   /Users/pigwan/.workbuddy/binaries/python/versions/3.13.12/bin/python3 \
+#       -m venv /Users/pigwan/.workbuddy/binaries/python/envs/default
+#   /Users/pigwan/.workbuddy/binaries/python/envs/default/bin/pip install -r requirements.txt
+# 之后所有脚本都用这个 venv 的 python 跑：
+#   /Users/pigwan/.workbuddy/binaries/python/envs/default/bin/python scripts/lesson_pack.py ...
+
+python-docx>=1.1.0      # 生成 .docx（教学设计/学案/练习/作业）
+python-pptx>=0.6.23     # 生成 .pptx（教学课件）
